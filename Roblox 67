@@ -1,5 +1,5 @@
 
--- MY HUB | POSITIONS 200 V7
+-- MY HUB | POSITIONS 200 V8
 -- LocalScript - StarterPlayerScripts
 
 local Players = game:GetService("Players")
@@ -7,135 +7,135 @@ local RunService = game:GetService("RunService")
 
 local player = Players.LocalPlayer
 
--- 127 POSIÇÕES PREDEFINIDAS
+-- POSICOES FIXAS
 local positions = {
-    [1] = CFrame.new(2.19, 10.24, 41.83),
-    [2] = CFrame.new(0.50, 8.61, 105.18),
-    [3] = CFrame.new(-0.09, 8.61, 278.72),
-    [4] = CFrame.new(51.87, 8.61, 328.33),
-    [5] = CFrame.new(57.35, 8.61, 461.13),
-    [6] = CFrame.new(-4.57, 8.61, 471.04),
-    [7] = CFrame.new(-2.71, 8.61, 526.46),
-    [8] = CFrame.new(-16.79, 13.48, 576.41),
-    [9] = CFrame.new(-16.39, 72.49, 738.12),
-    [10] = CFrame.new(-16.19, 76.90, 755.72),
-    [11] = CFrame.new(-1.97, 76.90, 757.15),
-    [12] = CFrame.new(-0.43, 76.90, 876.58),
-    [13] = CFrame.new(1.88, 76.90, 931.00),
-    [14] = CFrame.new(4.05, 76.90, 1122.21),
-    [15] = CFrame.new(2.03, 76.90, 1368.98),
-    [16] = CFrame.new(-15.92, 76.90, 1374.56),
-    [17] = CFrame.new(-382.95, 66.92, 1362.65),
-    [18] = CFrame.new(-534.96, 54.25, 1435.63),
-    [19] = CFrame.new(-534.23, 54.25, 1466.54),
-    [20] = CFrame.new(-559.42, 54.25, 1485.78),
-    [21] = CFrame.new(-563.41, 46.19, 1554.35),
-    [22] = CFrame.new(-635.95, 61.27, 1589.08),
-    [23] = CFrame.new(-768.23, 77.91, 1641.88),
-    [24] = CFrame.new(-997.91, 102.75, 1578.54),
-    [25] = CFrame.new(-1036.00, 54.25, 1489.59),
-    [26] = CFrame.new(-1023.34, 63.28, 1495.81),
-    [27] = CFrame.new(-1023.34, 76.88, 1495.81),
-    [28] = CFrame.new(-1023.34, 97.34, 1495.81),
-    [29] = CFrame.new(-1023.34, 129.21, 1495.81),
-    [30] = CFrame.new(-1023.34, 147.44, 1495.81),
-    [31] = CFrame.new(-1023.34, 154.86, 1495.81),
-    [32] = CFrame.new(-1022.48, 163.67, 1515.76),
-    [33] = CFrame.new(-1022.48, 243.12, 1515.76),
-    [34] = CFrame.new(-1022.48, 278.76, 1515.76),
-    [35] = CFrame.new(-1162.56, 296.36, 1503.47),
-    [36] = CFrame.new(-2975.04, 296.25, 1470.75),
-    [37] = CFrame.new(-2974.31, 292.78, 1519.83),
-    [38] = CFrame.new(-3122.17, 304.39, 1682.39),
-    [39] = CFrame.new(-3311.11, 312.69, 1686.87),
-    [40] = CFrame.new(-3517.86, 318.98, 1679.45),
-    [41] = CFrame.new(-3790.66, 318.72, 1684.25),
-    [42] = CFrame.new(-3943.91, 327.30, 1514.48),
-    [43] = CFrame.new(-3991.51, 296.25, 1465.53),
-    [44] = CFrame.new(-4366.00, 470.76, 1529.83),
-    [45] = CFrame.new(-4384.95, 470.76, 1563.54),
-    [46] = CFrame.new(-4366.11, 480.07, 1708.45),
-    [47] = CFrame.new(-4422.39, 470.58, 1968.68),
-    [48] = CFrame.new(-4459.85, 475.81, 2060.81),
-    [49] = CFrame.new(-4719.04, 487.58, 2048.46),
-    [50] = CFrame.new(-4908.52, 490.15, 2036.13),
-    [51] = CFrame.new(-5182.13, 487.06, 2013.89),
-    [52] = CFrame.new(-5297.88, 470.58, 1977.99),
-    [53] = CFrame.new(-5345.92, 474.52, 1911.07),
-    [54] = CFrame.new(-5422.36, 485.83, 1680.93),
-    [55] = CFrame.new(-5375.87, 506.70, 1506.42),
-    [56] = CFrame.new(-5360.24, 470.36, 1480.34),
-    [57] = CFrame.new(-5657.40, 488.64, 1342.43),
-    [58] = CFrame.new(-5900.07, 486.51, 1562.61),
-    [59] = CFrame.new(-6186.10, 489.15, 1430.91),
-    [60] = CFrame.new(-6480.29, 489.20, 1383.10),
-    [61] = CFrame.new(-6805.19, 521.36, 1486.49),
-    [62] = CFrame.new(-6845.52, 521.36, 1487.02),
-    [63] = CFrame.new(-6846.74, 521.36, 1518.50),
-    [64] = CFrame.new(-6845.47, 505.20, 1545.61),
-    [65] = CFrame.new(-7005.16, 481.10, 1559.10),
-    [66] = CFrame.new(-7165.40, 477.25, 1576.80),
-    [67] = CFrame.new(-7413.36, 486.81, 1571.30),
-    [68] = CFrame.new(-7581.73, 474.06, 1566.54),
-    [69] = CFrame.new(-7743.59, 480.28, 1560.85),
-    [70] = CFrame.new(-7998.96, 481.51, 1572.51),
-    [71] = CFrame.new(-8243.76, 489.09, 1583.85),
-    [72] = CFrame.new(-8354.43, 491.48, 1561.27),
-    [73] = CFrame.new(-8435.41, 484.24, 1656.15),
-    [74] = CFrame.new(-8515.93, 495.03, 1651.10),
-    [75] = CFrame.new(-8660.78, 486.84, 1641.29),
-    [76] = CFrame.new(-8812.96, 496.26, 1631.27),
-    [77] = CFrame.new(-9052.98, 506.12, 1631.21),
-    [78] = CFrame.new(-9239.42, 517.29, 1628.16),
-    [79] = CFrame.new(-9498.49, 519.83, 1625.32),
-    [80] = CFrame.new(-9844.28, 522.87, 1621.58),
-    [81] = CFrame.new(-10206.31, 515.67, 1601.33),
-    [82] = CFrame.new(-10219.96, 505.94, 1515.92),
-    [83] = CFrame.new(-10224.24, 518.54, 1482.75),
-    [84] = CFrame.new(-10262.58, 438.66, 1484.81),
-    [85] = CFrame.new(-10321.25, 472.77, 1900.02),
-    [86] = CFrame.new(-10336.15, 497.54, 2137.34),
-    [87] = CFrame.new(-10315.66, 532.99, 2466.60),
-    [88] = CFrame.new(-10320.59, 590.86, 2840.14),
-    [89] = CFrame.new(-8805.43, 465.76, 2048.77),
-    [90] = CFrame.new(-8968.09, 461.48, 2020.58),
-    [91] = CFrame.new(-9230.56, 446.47, 1998.85),
-    [92] = CFrame.new(-9474.20, 435.46, 1981.32),
-    [93] = CFrame.new(-9693.78, 422.75, 1965.75),
-    [94] = CFrame.new(-9876.25, 415.71, 1948.18),
-    [95] = CFrame.new(-10049.25, 412.33, 1931.93),
-    [96] = CFrame.new(-10051.55, 550.29, 2714.22),
-    [97] = CFrame.new(-10027.12, 600.99, 3055.07),
-    [98] = CFrame.new(-10048.15, 596.71, 3248.84),
-    [99] = CFrame.new(-10080.02, 591.04, 3504.91),
-    [100] = CFrame.new(-10104.59, 587.19, 3678.14),
-    [101] = CFrame.new(-10143.75, 793.54, 3807.96),
-    [102] = CFrame.new(-10347.43, 782.84, 3839.64),
-    [103] = CFrame.new(-10543.67, 775.15, 3859.59),
-    [104] = CFrame.new(-10788.37, 765.56, 3848.17),
-    [105] = CFrame.new(-10941.05, 759.54, 3826.10),
-    [106] = CFrame.new(-11091.39, 753.65, 3810.54),
-    [107] = CFrame.new(-11257.62, 767.37, 3809.70),
-    [108] = CFrame.new(-11431.31, 774.93, 3804.51),
-    [109] = CFrame.new(-11554.36, 775.94, 3803.47),
-    [110] = CFrame.new(-11738.21, 777.47, 3834.72),
-    [111] = CFrame.new(-11959.97, 779.33, 3831.59),
-    [112] = CFrame.new(-12077.25, 780.32, 3837.50),
-    [113] = CFrame.new(-12227.21, 781.57, 3844.90),
-    [114] = CFrame.new(-12453.59, 783.45, 3809.63),
-    [115] = CFrame.new(-12724.60, 786.35, 3851.34),
-    [116] = CFrame.new(-12919.59, 784.98, 3869.28),
-    [117] = CFrame.new(-13147.07, 809.67, 3869.87),
-    [118] = CFrame.new(-13146.13, 829.98, 4049.86),
-    [119] = CFrame.new(-13350.18, 820.46, 4057.06),
-    [120] = CFrame.new(-14088.91, 811.79, 4056.76),
-    [121] = CFrame.new(-14102.38, 804.50, 3773.13),
-    [122] = CFrame.new(-14099.78, 794.40, 3493.71),
-    [123] = CFrame.new(-14101.81, 804.54, 3060.52),
-    [124] = CFrame.new(-13999.95, 792.28, 3009.97),
-    [125] = CFrame.new(-13985.36, 783.56, 3111.02),
-    [126] = CFrame.new(-14008.96, 767.31, 3094.79),
-    [127] = CFrame.new(-14002.40, 750.29, 3087.83),
+    [1] = CFrame.new(2.19,10.24,41.83),
+    [2] = CFrame.new(0.50,8.61,105.18),
+    [3] = CFrame.new(-0.09,8.61,278.72),
+    [4] = CFrame.new(51.87,8.61,328.33),
+    [5] = CFrame.new(57.35,8.61,461.13),
+    [6] = CFrame.new(-4.57,8.61,471.04),
+    [7] = CFrame.new(-2.71,8.61,526.46),
+    [8] = CFrame.new(-16.79,13.48,576.41),
+    [9] = CFrame.new(-16.39,72.49,738.12),
+    [10] = CFrame.new(-16.19,76.90,755.72),
+    [11] = CFrame.new(-1.97,76.90,757.15),
+    [12] = CFrame.new(-0.43,76.90,876.58),
+    [13] = CFrame.new(1.88,76.90,931.00),
+    [14] = CFrame.new(4.05,76.90,1122.21),
+    [15] = CFrame.new(2.03,76.90,1368.98),
+    [16] = CFrame.new(-15.92,76.90,1374.56),
+    [17] = CFrame.new(-382.95,66.92,1362.65),
+    [18] = CFrame.new(-534.96,54.25,1435.63),
+    [19] = CFrame.new(-534.23,54.25,1466.54),
+    [20] = CFrame.new(-559.42,54.25,1485.78),
+    [21] = CFrame.new(-563.41,46.19,1554.35),
+    [22] = CFrame.new(-635.95,61.27,1589.08),
+    [23] = CFrame.new(-768.23,77.91,1641.88),
+    [24] = CFrame.new(-997.91,102.75,1578.54),
+    [25] = CFrame.new(-1036,54.25,1489.59),
+    [26] = CFrame.new(-1023.34,63.28,1495.81),
+    [27] = CFrame.new(-1023.34,76.88,1495.81),
+    [28] = CFrame.new(-1023.34,97.34,1495.81),
+    [29] = CFrame.new(-1023.34,129.21,1495.81),
+    [30] = CFrame.new(-1023.34,147.44,1495.81),
+    [31] = CFrame.new(-1023.34,154.86,1495.81),
+    [32] = CFrame.new(-1022.48,163.67,1515.76),
+    [33] = CFrame.new(-1022.48,243.12,1515.76),
+    [34] = CFrame.new(-1022.48,278.76,1515.76),
+    [35] = CFrame.new(-1162.56,296.36,1503.47),
+    [36] = CFrame.new(-2975.04,296.25,1470.75),
+    [37] = CFrame.new(-2974.31,292.78,1519.83),
+    [38] = CFrame.new(-3122.17,304.39,1682.39),
+    [39] = CFrame.new(-3311.11,312.69,1686.87),
+    [40] = CFrame.new(-3517.86,318.98,1679.45),
+    [41] = CFrame.new(-3790.66,318.72,1684.25),
+    [42] = CFrame.new(-3943.91,327.30,1514.48),
+    [43] = CFrame.new(-3991.51,296.25,1465.53),
+    [44] = CFrame.new(-4366,470.76,1529.83),
+    [45] = CFrame.new(-4384.95,470.76,1563.54),
+    [46] = CFrame.new(-4366.11,480.07,1708.45),
+    [47] = CFrame.new(-4422.39,470.58,1968.68),
+    [48] = CFrame.new(-4459.85,475.81,2060.81),
+    [49] = CFrame.new(-4719.04,487.58,2048.46),
+    [50] = CFrame.new(-4908.52,490.15,2036.13),
+    [51] = CFrame.new(-5182.13,487.06,2013.89),
+    [52] = CFrame.new(-5297.88,470.58,1977.99),
+    [53] = CFrame.new(-5345.92,474.52,1911.07),
+    [54] = CFrame.new(-5422.36,485.83,1680.93),
+    [55] = CFrame.new(-5375.87,506.70,1506.42),
+    [56] = CFrame.new(-5360.24,470.36,1480.34),
+    [57] = CFrame.new(-5657.40,488.64,1342.43),
+    [58] = CFrame.new(-5900.07,486.51,1562.61),
+    [59] = CFrame.new(-6186.10,489.15,1430.91),
+    [60] = CFrame.new(-6480.29,489.20,1383.10),
+    [61] = CFrame.new(-6805.19,521.36,1486.49),
+    [62] = CFrame.new(-6845.52,521.36,1487.02),
+    [63] = CFrame.new(-6846.74,521.36,1518.50),
+    [64] = CFrame.new(-6845.47,505.20,1545.61),
+    [65] = CFrame.new(-7005.16,481.10,1559.10),
+    [66] = CFrame.new(-7165.40,477.25,1576.80),
+    [67] = CFrame.new(-7413.36,486.81,1571.30),
+    [68] = CFrame.new(-7581.73,474.06,1566.54),
+    [69] = CFrame.new(-7743.59,480.28,1560.85),
+    [70] = CFrame.new(-7998.96,481.51,1572.51),
+    [71] = CFrame.new(-8243.76,489.09,1583.85),
+    [72] = CFrame.new(-8354.43,491.48,1561.27),
+    [73] = CFrame.new(-8435.41,484.24,1656.15),
+    [74] = CFrame.new(-8515.93,495.03,1651.10),
+    [75] = CFrame.new(-8660.78,486.84,1641.29),
+    [76] = CFrame.new(-8812.96,496.26,1631.27),
+    [77] = CFrame.new(-9052.98,506.12,1631.21),
+    [78] = CFrame.new(-9239.42,517.29,1628.16),
+    [79] = CFrame.new(-9498.49,519.83,1625.32),
+    [80] = CFrame.new(-9844.28,522.87,1621.58),
+    [81] = CFrame.new(-10206.31,515.67,1601.33),
+    [82] = CFrame.new(-10219.96,505.94,1515.92),
+    [83] = CFrame.new(-10224.24,518.54,1482.75),
+    [84] = CFrame.new(-10262.58,438.66,1484.81),
+    [85] = CFrame.new(-10321.25,472.77,1900.02),
+    [86] = CFrame.new(-10336.15,497.54,2137.34),
+    [87] = CFrame.new(-10315.66,532.99,2466.60),
+    [88] = CFrame.new(-10320.59,590.86,2840.14),
+    [89] = CFrame.new(-8805.43,465.76,2048.77),
+    [90] = CFrame.new(-8968.09,461.48,2020.58),
+    [91] = CFrame.new(-9230.56,446.47,1998.85),
+    [92] = CFrame.new(-9474.20,435.46,1981.32),
+    [93] = CFrame.new(-9693.78,422.75,1965.75),
+    [94] = CFrame.new(-9876.25,415.71,1948.18),
+    [95] = CFrame.new(-10049.25,412.33,1931.93),
+    [96] = CFrame.new(-10051.55,550.29,2714.22),
+    [97] = CFrame.new(-10027.12,600.99,3055.07),
+    [98] = CFrame.new(-10048.15,596.71,3248.84),
+    [99] = CFrame.new(-10080.02,591.04,3504.91),
+    [100] = CFrame.new(-10104.59,587.19,3678.14),
+    [101] = CFrame.new(-10143.75,793.54,3807.96),
+    [102] = CFrame.new(-10347.43,782.84,3839.64),
+    [103] = CFrame.new(-10543.67,775.15,3859.59),
+    [104] = CFrame.new(-10788.37,765.56,3848.17),
+    [105] = CFrame.new(-10941.05,759.54,3826.10),
+    [106] = CFrame.new(-11091.39,753.65,3810.54),
+    [107] = CFrame.new(-11257.62,767.37,3809.70),
+    [108] = CFrame.new(-11431.31,774.93,3804.51),
+    [109] = CFrame.new(-11554.36,775.94,3803.47),
+    [110] = CFrame.new(-11738.21,777.47,3834.72),
+    [111] = CFrame.new(-11959.97,779.33,3831.59),
+    [112] = CFrame.new(-12077.25,780.32,3837.50),
+    [113] = CFrame.new(-12227.21,781.57,3844.90),
+    [114] = CFrame.new(-12453.59,783.45,3809.63),
+    [115] = CFrame.new(-12724.60,786.35,3851.34),
+    [116] = CFrame.new(-12919.59,784.98,3869.28),
+    [117] = CFrame.new(-13147.07,809.67,3869.87),
+    [118] = CFrame.new(-13146.13,829.98,4049.86),
+    [119] = CFrame.new(-13350.18,820.46,4057.06),
+    [120] = CFrame.new(-14088.91,811.79,4056.76),
+    [121] = CFrame.new(-14102.38,804.50,3773.13),
+    [122] = CFrame.new(-14099.78,794.40,3493.71),
+    [123] = CFrame.new(-14101.81,804.54,3060.52),
+    [124] = CFrame.new(-13999.95,792.28,3009.97),
+    [125] = CFrame.new(-13985.36,783.56,3111.02),
+    [126] = CFrame.new(-14008.96,767.31,3094.79),
+    [127] = CFrame.new(-14002.40,750.29,3087.83),
 }
 
 local fixedPositions = {}
@@ -145,14 +145,16 @@ end
 
 local selected = {}
 local buttons = {}
-
+local speed = 35
 local running = false
 local loopMode = false
 local movementToken = 0
 local platform
-local speed = 35
 local animationsEnabled = true
+local noclipEnabled = false
+local savedCollision = {}
 
+-- GUI
 local gui = Instance.new("ScreenGui")
 gui.Name = "MyHubPosition"
 gui.ResetOnSpawn = false
@@ -165,8 +167,8 @@ local function corner(obj,r)
 end
 
 local main = Instance.new("Frame")
-main.Size = UDim2.fromOffset(220,350)
-main.Position = UDim2.new(.5,-110,.5,-175)
+main.Size = UDim2.fromOffset(220,390)
+main.Position = UDim2.new(.5,-110,.5,-195)
 main.BackgroundColor3 = Color3.fromRGB(13,13,19)
 main.BorderSizePixel = 0
 main.Active = true
@@ -192,19 +194,6 @@ local function makeLabel(text,y,h)
     return l
 end
 
-makeLabel("MY HUB | POSITIONS 200",3,23)
-
-local number = Instance.new("TextBox")
-number.Size = UDim2.new(1,-12,0,23)
-number.Position = UDim2.fromOffset(6,27)
-number.BackgroundColor3 = Color3.fromRGB(35,35,45)
-number.TextColor3 = Color3.new(1,1,1)
-number.Text = "1"
-number.Font = Enum.Font.GothamBold
-number.TextSize = 12
-number.Parent = main
-corner(number,6)
-
 local function makeButton(text,y,color)
     local b = Instance.new("TextButton")
     b.Size = UDim2.new(1,-12,0,24)
@@ -218,6 +207,19 @@ local function makeButton(text,y,color)
     corner(b,6)
     return b
 end
+
+makeLabel("MY HUB | POSITIONS 200",3,23)
+
+local number = Instance.new("TextBox")
+number.Size = UDim2.new(1,-12,0,23)
+number.Position = UDim2.fromOffset(6,27)
+number.BackgroundColor3 = Color3.fromRGB(35,35,45)
+number.TextColor3 = Color3.new(1,1,1)
+number.Text = "1"
+number.Font = Enum.Font.GothamBold
+number.TextSize = 12
+number.Parent = main
+corner(number,6)
 
 local save = makeButton("SALVAR POSIÇÃO",54,
     Color3.fromRGB(0,105,190))
@@ -267,15 +269,11 @@ local function updateSaveButton()
     )
 
     if fixedPositions[n] then
-        save.Text = "🔒 POSIÇÃO BLOQUEADA"
+        save.Text = "POSIÇÃO BLOQUEADA"
         save.BackgroundColor3 = Color3.fromRGB(150,30,30)
-        save.Active = false
-        save.AutoButtonColor = false
     else
         save.Text = "SALVAR POSIÇÃO"
         save.BackgroundColor3 = Color3.fromRGB(0,105,190)
-        save.Active = true
-        save.AutoButtonColor = true
     end
 end
 
@@ -315,15 +313,14 @@ for i = 1,200 do
     updateButton(i)
 end
 
-number:GetPropertyChangedSignal("Text"):Connect(function()
-    updateSaveButton()
-end)
+number:GetPropertyChangedSignal("Text"):Connect(updateSaveButton)
 
 task.wait()
 scroll.CanvasSize = UDim2.fromOffset(
     0,grid.AbsoluteContentSize.Y+6
 )
 
+-- CONTROLES
 local start = makeButton("START PERCURSO",247,
     Color3.fromRGB(0,145,85))
 
@@ -332,18 +329,20 @@ local loop = makeButton("LOOP: DESLIGADO",275,
 
 local stop = makeButton("STOP",303,
     Color3.fromRGB(180,40,40))
-
 stop.Size = UDim2.new(0.5,-9,0,24)
 
-local animationButton = makeButton(
-    "ANIMAÇÃO: ON",303,
-    Color3.fromRGB(0,105,190)
-)
+local animationButton = makeButton("ANIMAÇÃO: ON",303,
+    Color3.fromRGB(0,105,190))
 animationButton.Size = UDim2.new(0.5,-9,0,24)
 animationButton.Position = UDim2.fromOffset(112,303)
 
-local status = makeLabel("Pontos salvos: 127/200",330,17)
+local noclipButton = makeButton("NOCLIP: OFF",331,
+    Color3.fromRGB(180,40,40))
 
+local status = makeLabel("Pontos salvos: 127/200",359,20)
+status.TextWrapped = true
+
+-- PERSONAGEM
 local function getCharacter()
     return player.Character
 end
@@ -368,15 +367,15 @@ local function updateCount()
     status.Text = "Pontos salvos: "..count.."/200"
 end
 
+-- SALVAR POSICAO
 save.MouseButton1Click:Connect(function()
     local n = math.clamp(
         math.floor(tonumber(number.Text) or 1),1,200
     )
-
     number.Text = tostring(n)
 
     if fixedPositions[n] then
-        status.BackgroundColor3 = Color3.fromRGB(0,0,0)
+        status.BackgroundColor3 = Color3.new(0,0,0)
         status.BackgroundTransparency = 0
         status.TextColor3 = Color3.new(1,1,1)
         status.Text = "🔒 essa posição não pode ser mudada infelizmente"
@@ -384,7 +383,6 @@ save.MouseButton1Click:Connect(function()
     end
 
     local root = getRoot()
-
     if root then
         positions[n] = root.CFrame
         updateButton(n)
@@ -402,18 +400,18 @@ number.FocusLost:Connect(function()
     updateSaveButton()
 end)
 
+-- ROTA
 local function getRoute()
     local route = {}
-
     for i = 1,200 do
         if selected[i] and positions[i] then
             table.insert(route,i)
         end
     end
-
     return route
 end
 
+-- PLATAFORMA
 local function createPlatform()
     local root = getRoot()
     if not root then return false end
@@ -432,35 +430,73 @@ local function createPlatform()
     platform.Material = Enum.Material.SmoothPlastic
     platform.Color = Color3.fromRGB(0,120,255)
     platform.Transparency = 0.15
-
     platform.CFrame = CFrame.new(
-        root.Position.X,
-        root.Position.Y-3.5,
-        root.Position.Z
+        root.Position.X,root.Position.Y-3.5,root.Position.Z
     )
-
     platform.Parent = workspace
     return true
 end
 
 local function updatePlatform()
     local root = getRoot()
-
     if root and platform and platform.Parent then
         platform.CFrame = CFrame.new(
-            root.Position.X,
-            root.Position.Y-3.5,
-            root.Position.Z
+            root.Position.X,root.Position.Y-3.5,root.Position.Z
         )
     end
 end
 
+-- NOCLIP
+local function applyNoclip()
+    local char = getCharacter()
+    if not char then return end
+
+    for _,part in ipairs(char:GetDescendants()) do
+        if part:IsA("BasePart") then
+            if savedCollision[part] == nil then
+                savedCollision[part] = part.CanCollide
+            end
+            part.CanCollide = false
+        end
+    end
+end
+
+local function disableNoclip()
+    for part,original in pairs(savedCollision) do
+        if part and part.Parent then
+            part.CanCollide = original
+        end
+    end
+    table.clear(savedCollision)
+end
+
+noclipButton.MouseButton1Click:Connect(function()
+    noclipEnabled = not noclipEnabled
+
+    if noclipEnabled then
+        applyNoclip()
+        noclipButton.Text = "NOCLIP: ON"
+        noclipButton.BackgroundColor3 = Color3.fromRGB(0,145,85)
+    else
+        disableNoclip()
+        noclipButton.Text = "NOCLIP: OFF"
+        noclipButton.BackgroundColor3 = Color3.fromRGB(180,40,40)
+    end
+end)
+
+-- MANTEM NOCLIP ATIVO
+local noclipConnection = RunService.Stepped:Connect(function()
+    if noclipEnabled then
+        applyNoclip()
+    end
+end)
+
+-- ANIMACOES
 local function applyAnimationState()
     local char = getCharacter()
     if not char then return end
 
     local animate = char:FindFirstChild("Animate")
-
     if animate and animate:IsA("LocalScript") then
         animate.Disabled = not animationsEnabled
     end
@@ -482,14 +518,12 @@ local function setAnimations(enabled)
     animationsEnabled = enabled
     applyAnimationState()
 
-    if animationsEnabled then
+    if enabled then
         animationButton.Text = "ANIMAÇÃO: ON"
-        animationButton.BackgroundColor3 =
-            Color3.fromRGB(0,105,190)
+        animationButton.BackgroundColor3 = Color3.fromRGB(0,105,190)
     else
         animationButton.Text = "ANIMAÇÃO: OFF"
-        animationButton.BackgroundColor3 =
-            Color3.fromRGB(180,40,40)
+        animationButton.BackgroundColor3 = Color3.fromRGB(180,40,40)
     end
 end
 
@@ -500,49 +534,51 @@ end)
 player.CharacterAdded:Connect(function()
     task.wait(1)
     applyAnimationState()
+    if noclipEnabled then
+        applyNoclip()
+    end
 end)
 
+-- MOVIMENTO DIRETO COM VELOCIDADE AJUSTAVEL
 local function moveTo(target,myToken)
-    local humanoid = getHumanoid()
+    local char = getCharacter()
     local root = getRoot()
 
-    if not humanoid or not root then
+    if not char or not root then
         return false
     end
 
-    humanoid.WalkSpeed = speed
-    humanoid:MoveTo(target.Position)
-
+    local targetPosition = target.Position
     local elapsed = 0
-    local refresh = 0
 
     while running and movementToken == myToken do
         local dt = RunService.Heartbeat:Wait()
         elapsed += dt
-        refresh += dt
 
-        humanoid = getHumanoid()
+        char = getCharacter()
         root = getRoot()
 
-        if not humanoid or not root then
+        if not char or not root then
             return false
         end
 
-        updatePlatform()
+        local current = root.Position
+        local difference = targetPosition-current
+        local distance = difference.Magnitude
 
-        local distance = (root.Position-target.Position).Magnitude
-
-        if distance <= 2.5 then
+        if distance <= 0.5 then
+            char:PivotTo(CFrame.new(targetPosition)*root.CFrame.Rotation)
+            updatePlatform()
             return true
         end
 
-        if refresh >= 6 then
-            humanoid.WalkSpeed = speed
-            humanoid:MoveTo(target.Position)
-            refresh = 0
-        end
+        local step = math.min(speed*dt,distance)
+        local nextPosition = current+difference.Unit*step
 
-        if elapsed >= 60 then
+        char:PivotTo(CFrame.new(nextPosition)*root.CFrame.Rotation)
+        updatePlatform()
+
+        if elapsed >= 120 then
             return false
         end
     end
@@ -550,6 +586,7 @@ local function moveTo(target,myToken)
     return false
 end
 
+-- PARAR
 local function stopMovement()
     running = false
     loopMode = false
@@ -564,6 +601,7 @@ local function stopMovement()
     loop.BackgroundColor3 = Color3.fromRGB(110,65,190)
 end
 
+-- INICIAR ROTA
 local function startRoute()
     if running then return end
 
@@ -591,13 +629,9 @@ local function startRoute()
                 end
 
                 if positions[i] then
-                    status.Text = "Caminhando para "..i
+                    status.Text = "Indo para posição "..i
 
-                    local success = moveTo(
-                        positions[i],
-                        myToken
-                    )
-
+                    local success = moveTo(positions[i],myToken)
                     if not success then
                         break
                     end
@@ -644,6 +678,7 @@ stop.MouseButton1Click:Connect(function()
     status.Text = "Movimento parado!"
 end)
 
+-- ABRIR E FECHAR
 local toggle = Instance.new("TextButton")
 toggle.Name = "OpenClose"
 toggle.Size = UDim2.fromOffset(38,38)
